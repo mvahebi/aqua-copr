@@ -1,5 +1,5 @@
 Name:           aqua
-Version:        2.66.5
+Version:        2.66.6
 Release:        1%{?dist}
 Summary:        Declarative CLI version manager
 License:        MIT
